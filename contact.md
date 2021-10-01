@@ -8,11 +8,11 @@ Novel
 
 Miscellaneous
 
-+ [Web Chikuma | Essay](http://www.webchikuma.jp/articles/-/1204)
-+ [Denfaminicogamer | Videogame](http://news.denfaminicogamer.jp/tag/%E8%97%A4%E7%94%B0%E7%A5%A5%E5%B9%B3)
 + [IGN Japan | Game-fable](http://jp.ign.com/game-fable)
 + [IGN Japan | Videogame](https://jp.ign.com/u/fujita-shohei)
++ [Denfaminicogamer | Videogame](http://news.denfaminicogamer.jp/tag/%E8%97%A4%E7%94%B0%E7%A5%A5%E5%B9%B3)
 + [EKRITS | Design](http://ekrits.jp/author/fujita/)
++ [Web Chikuma | Essay](http://www.webchikuma.jp/articles/-/1204)
 + [Automaton | Game Review](http://jp.automaton.am/author/syohei-fujita/)
 + [Gendai Business | Column](http://gendai.ismedia.jp/list/author/shoheifujita)
 + [Note | Journal](https://note.com/rollstone_)
