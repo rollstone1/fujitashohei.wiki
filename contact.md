@@ -1,4 +1,4 @@
-contact -> [fujitashohei.sf@gmail.com](fujitashohei.sf@gmail.com)
+contact -> [fujitashohei.sf@gmail.com](mailto:fujitashohei.sf@gmail.com)
 
 Novel
 
